@@ -98,7 +98,8 @@
       Training von KI-Modellen verwendet.
     </p>
     <p>
-      An Dritte geht nur eines: Für Titel- und Tag-Vorschläge schickt die App Titel, Beschreibung und Dateinamen
+      An Dritte geht nur zweierlei, beides an Anthropic (Claude, über Claude Code). Erstens: Für Titel- und
+      Tag-Vorschläge schickt die App Titel, Beschreibung und Dateinamen
       einzelner eigener Videos, den Titel des deutschen Originals und Titel anderer Videos desselben Kanals an Anthropic
       (Claude, über Claude Code) – wenn bei einem Video noch der Dateiname als Titel steht; für eigene lange Videos, die
       seltener angeklickt werden als im Kanal üblich, die YouTube kaum zeigt, obwohl die Zuschauer dranbleiben, oder
@@ -109,6 +110,20 @@
       gute Titel wählt sie Titel des Kanals, die deutlich öfter angeklickt werden als die anderen; Claude erfährt nur,
       dass sie gut angeklickt werden. Zahlen aus YouTube Analytics gehen dabei nicht an Anthropic.
       Die Betreiber prüfen jeden Vorschlag und tragen ihn selbst ein.
+    </p>
+    <p>
+      Zweitens, für den Wochenbericht: Einmal pro Woche schickt die App zusammengefasste Kennzahlen der verbundenen
+      Kanäle für die vergangene Woche an Anthropic, damit Claude daraus eine Einschätzung und Vorschläge für die
+      Betreiber schreibt. Das sind je Kanal Aufrufe, Wiedergabezeit, durchschnittlich angesehener Anteil, Impressions
+      und Klickrate, gewonnene und verlorene Abonnenten, beim Partnerprogramm-Kanal der geschätzte Umsatz und die
+      Wiedergabezeit nach Traffic-Quelle – jeweils mit den Werten der Vorwochen und derselben Woche ein Jahr früher –,
+      dazu Titel und Wiedergabezeit der Videos, deren Wiedergabezeit sich gegenüber der Vorwoche am stärksten verändert
+      hat, Titel, Aufrufe und Wiedergabezeit neuer Videos in ihren ersten sieben Tagen (verglichen mit den Videos
+      davor), Titel und Wiedergabezeit umbenannter Videos vor und nach der Umbenennung und die früheren Vorschläge von
+      Claude mit der Entscheidung der Betreiber dazu. Daten einzelner Zuschauer, Länder und Alter oder Geschlecht der Zuschauer sind nicht dabei. Den
+      Bericht speichert die App lokal wie die anderen Daten aus der Google-Verbindung.
+    </p>
+    <p>
       Anfragen laufen über das Abo der Betreiber bei Anthropic; weitere KI-Anbieter erhalten von der App keine Daten.
     </p>
     <p>
@@ -129,7 +144,8 @@
       <li>Öffentliche Daten, die ohne Google-Verbindung geladen werden, höchstens 30 Tage – auch in den Sicherungskopien.</li>
       <li>Daten aus der Google-Verbindung, solange die Verbindung besteht. Die App prüft die Verbindung täglich.</li>
       <li>Beim Trennen der Verbindung in der App werden diese Daten sofort gelöscht, nach einem Widerruf bei Google
-        spätestens nach 7 Tagen – jeweils auch aus den Sicherungskopien.</li>
+        spätestens nach 7 Tagen – jeweils auch aus den Sicherungskopien. Das gilt auch für jeden Wochenbericht, der
+        Zahlen des Kanals enthält.</li>
     </ul>
 
     <h2>Zugriff widerrufen</h2>
